@@ -1,0 +1,12 @@
+﻿.venv/
+venv/
+__pycache__/
+*.pyc
+.env
+.idea/
+.vscode/
+reports_probe/
+reports/
+*.crdownload
+~$*
+.pytest_cache/

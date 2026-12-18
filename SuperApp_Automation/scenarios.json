@@ -1,0 +1,29 @@
+﻿{
+  "_help": "One block per scenario. Each line = product_id + ean + qty. The size id (attribute_id) is looked up automatically from the EAN. Add or remove lines to make a scenario multi-line.",
+  "SLSQ": {
+    "name": "Single Line Single Quantity",
+    "lines": [
+      {"product_id": 560664, "ean": "8905053539168", "qty": 1}
+    ]
+  },
+  "SLMQ": {
+    "name": "Single Line Multi Quantity",
+    "lines": [
+      {"product_id": 560664, "ean": "8905053539151", "qty": 2}
+    ]
+  },
+  "MLSQ": {
+    "name": "Multi Line Single Quantity",
+    "lines": [
+      {"product_id": 560664, "ean": "8905053539175", "qty": 1},
+      {"product_id": 560664, "ean": "8905053539182", "qty": 1}
+    ]
+  },
+  "MLMQ": {
+    "name": "Multi Line Multi Quantity",
+    "lines": [
+      {"product_id": 560664, "ean": "8905053539175", "qty": 2},
+      {"product_id": 560664, "ean": "8905053539182", "qty": 2}
+    ]
+  }
+}

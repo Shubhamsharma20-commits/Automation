@@ -1,0 +1,5 @@
+How you run	Where the items come from	Orders placed
+python place_order.py -s MLMQ	scenarios.json	the scenario you named
+python place_order.py -s all	scenarios.json	all four
+python place_order.py (no -s)	.env	one
+pytest -s	.env	one
